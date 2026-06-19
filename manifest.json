@@ -1,0 +1,14 @@
+{
+  "name": "後援会シート読み取り",
+  "short_name": "後援会OCR",
+  "description": "後援会入会シートをカメラで読み取りCSV出力するアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E8640A",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
